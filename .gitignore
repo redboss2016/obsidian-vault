@@ -1,0 +1,17 @@
+# Obsidian 本机状态（两台电脑会冲突，不同步）
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+
+# 系统临时文件
+.DS_Store
+Thumbs.db
+*.tmp
+*.swp
+*~
+desktop.ini
+
+# 机密（如未来新增，按此规则排除）
+.env
+*.key
+*.pem
