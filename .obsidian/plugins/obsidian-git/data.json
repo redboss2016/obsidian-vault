@@ -1,1 +1,1 @@
-{"autoPullOnBoot":true,"autoSaveInterval":15,"autoPushInterval":15,"autoPullInterval":15,"disablePush":false,"pullBeforePush":true,"autoCommitMessage":"vault backup: {{date}}"}
+{"autoPullOnBoot":true,"autoSaveInterval":15,"autoPushInterval":15,"autoPullInterval":15,"disablePush":false,"pullBeforePush":true,"autoCommitMessage":"vault backup: {{date}}","gitPath":"C:/Program Files\\Git\\cmd\\git.exe"}
