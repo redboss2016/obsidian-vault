@@ -15,3 +15,6 @@ desktop.ini
 .env
 *.key
 *.pem
+
+# Obsidian Git 插件：gitPath 等为各机相关配置，不同步，各机自维护
+.obsidian/plugins/obsidian-git/data.json

@@ -1,1 +1,0 @@
-{"autoPullOnBoot": true, "autoSaveInterval": 15, "autoPushInterval": 15, "autoPullInterval": 15, "disablePush": false, "pullBeforePush": true, "autoCommitMessage": "vault backup: {{date}}", "gitPath": "C:/Users/25191/.workbuddy/vendor/PortableGit/mingw64/bin/git.exe"}
